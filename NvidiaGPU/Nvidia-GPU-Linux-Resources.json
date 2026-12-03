@@ -393,6 +393,35 @@
           "Name": "CUDA",
           "Versions": [
             {
+              "DriverVersion": "620.70.10",
+              "DriverBranch": "620",
+              "DriverPinPackage": "nvidia-driver-pinning-620.70.10",
+              "DriverPackage": "nvidia-open",
+              "CUDA Toolkit": "Latest",
+              "SupportedVmFamilyAndGPUModel": {
+                "NC_A100_v4 series": {
+                  "GpuModel": "NVIDIA A100"
+                }
+              },
+              "Drivers": [
+                {
+                  "SupportedOSVersions": [
+                    "Ubuntu 24.04 LTS"
+                  ],
+                  "RepoUrl": "https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2404/x86_64/",
+                  "RepositorySetup": {
+                    "PackageManager": "apt",
+                    "Trust": {
+                      "Method": "keyring",
+                      "PackageUrl": "https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2404/x86_64/cuda-keyring_1.1-1_all.deb",
+                      "PackageFile": "cuda-keyring_1.1-1_all.deb"
+                    }
+                  },
+                  "InstallMethod": 1
+                }
+              ]
+            },
+            {
               "DriverVersion": "610",
               "DriverBranch": "610",
               "DriverPinPackage": "nvidia-driver-pinning-610",
