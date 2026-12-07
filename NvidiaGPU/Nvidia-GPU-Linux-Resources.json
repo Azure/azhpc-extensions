@@ -113,7 +113,7 @@
       "NDv2 series": {
         "GpuModel": "NVIDIA Tesla V100",
         "DefaultCategory": "CUDA",
-        "DefaultDriverVersion": "Latest",
+        "DefaultDriverVersion": "615",
         "RegionSupport": "DefaultAllRegions"
       },
       "ND family": {
@@ -228,21 +228,17 @@
           "Versions": [
             {
               "DriverVersion": "Latest",
-              "DriverBranch": "615",
-              "DriverPinPackage": "nvidia-driver-pinning-615",
-              "DriverPackage": "cuda-drivers",
-              "RhelCudaPackage": "cuda",
+              "DriverBranch": "620",
+              "DriverPinPackage": "nvidia-driver-pinning-620",
+              "DriverPackage": "nvidia-open",
+              "RhelCudaPackage": "nvidia-open",
               "CUDA Toolkit": "Latest",
               "SupportedVmFamilyAndGPUModel": {
-                "NC series": {"GpuModel": "NVIDIA Tesla K80"},
-                "NCv2 series": {"GpuModel": "NVIDIA Tesla P100"},
-                "NCasT4_v3 sizes": {"GpuModel": "Nvidia Tesla T4", "DriverPackage": "nvidia-open", "RhelDriverModuleStream": "615-open", "RhelCudaPackage": "nvidia-open"},
-                "NVv3 Series": {"GpuModel": "NVIDIA Tesla M60"},
-                "NC_A100_v4 series": {"GpuModel": "NVIDIA A100", "DriverPackage": "nvidia-open", "RhelDriverModuleStream": "615-open", "RhelCudaPackage": "nvidia-open"},
-                "NC_H100_v5 series": {"GpuModel": "NVIDIA H100 NVL GPU", "DriverPackage": "nvidia-open", "RhelDriverModuleStream": "615-open", "RhelCudaPackage": "nvidia-open"},
-                "NCC_H100_v5 series": {"GpuModel": "NVIDIA H100 Tensor Core GPU", "DriverPackage": "nvidia-open", "RhelDriverModuleStream": "615-open", "RhelCudaPackage": "nvidia-open"},
-                "NDv2 series": {"GpuModel": "NVIDIA Tesla V100"},
-                "ND family": {"VMSeries": "ND*-A100-v4, ND-H100-V5, ND-H200-v5, ND-GB200-v6, ND-GB300-v6", "DriverPackage": "nvidia-open", "RhelDriverModuleStream": "615-open", "RhelCudaPackage": "nvidia-open"}
+                "NCasT4_v3 sizes": {"GpuModel": "Nvidia Tesla T4", "DriverPackage": "nvidia-open", "RhelDriverModuleStream": "620-open", "RhelCudaPackage": "nvidia-open"},
+                "NC_A100_v4 series": {"GpuModel": "NVIDIA A100", "DriverPackage": "nvidia-open", "RhelDriverModuleStream": "620-open", "RhelCudaPackage": "nvidia-open"},
+                "NC_H100_v5 series": {"GpuModel": "NVIDIA H100 NVL GPU", "DriverPackage": "nvidia-open", "RhelDriverModuleStream": "620-open", "RhelCudaPackage": "nvidia-open"},
+                "NCC_H100_v5 series": {"GpuModel": "NVIDIA H100 Tensor Core GPU", "DriverPackage": "nvidia-open", "RhelDriverModuleStream": "620-open", "RhelCudaPackage": "nvidia-open"},
+                "ND family": {"VMSeries": "ND*-A100-v4, ND-H100-V5, ND-H200-v5, ND-GB200-v6, ND-GB300-v6", "DriverPackage": "nvidia-open", "RhelDriverModuleStream": "620-open", "RhelCudaPackage": "nvidia-open"}
               },
               "Drivers": [
                 {
@@ -288,20 +284,21 @@
                   "SupportedOSVersions": ["RHEL/CentOS 10.x"],
                   "RepoUrl": "https://developer.download.nvidia.com/compute/cuda/repos/rhel10/x86_64/cuda-rhel10.repo",
                   "DKMSUrl": "https://dl.fedoraproject.org/pub/epel/epel-release-latest-10.noarch.rpm",
+                  "DriverModuleStream": "620",
                   "InstallMethod": 2
                 },
                 {
                   "SupportedOSVersions": ["RHEL/CentOS 9.x"],
                   "RepoUrl": "https://developer.download.nvidia.com/compute/cuda/repos/rhel9/x86_64/cuda-rhel9.repo",
                   "DKMSUrl": "https://dl.fedoraproject.org/pub/epel/epel-release-latest-9.noarch.rpm",
-                  "DriverModuleStream": "615",
+                  "DriverModuleStream": "620",
                   "InstallMethod": 2
                 },
                 {
                   "SupportedOSVersions": ["RHEL/CentOS 8.x"],
                   "RepoUrl": "https://developer.download.nvidia.com/compute/cuda/repos/rhel8/x86_64/cuda-rhel8.repo",
                   "DKMSUrl": "https://dl.fedoraproject.org/pub/epel/epel-release-latest-8.noarch.rpm",
-                  "DriverModuleStream": "615",
+                  "DriverModuleStream": "620",
                   "InstallMethod": 2
                 }
               ]
@@ -392,6 +389,86 @@
         {
           "Name": "CUDA",
           "Versions": [
+            {
+              "DriverVersion": "615",
+              "DriverBranch": "615",
+              "DriverPinPackage": "nvidia-driver-pinning-615",
+              "DriverPackage": "cuda-drivers",
+              "RhelCudaPackage": "cuda",
+              "CUDA Toolkit": "Latest",
+              "SupportedVmFamilyAndGPUModel": {
+                "NC series": {"GpuModel": "NVIDIA Tesla K80"},
+                "NCv2 series": {"GpuModel": "NVIDIA Tesla P100"},
+                "NCasT4_v3 sizes": {"GpuModel": "Nvidia Tesla T4", "DriverPackage": "nvidia-open", "RhelDriverModuleStream": "615-open", "RhelCudaPackage": "nvidia-open"},
+                "NVv3 Series": {"GpuModel": "NVIDIA Tesla M60"},
+                "NC_A100_v4 series": {"GpuModel": "NVIDIA A100", "DriverPackage": "nvidia-open", "RhelDriverModuleStream": "615-open", "RhelCudaPackage": "nvidia-open"},
+                "NC_H100_v5 series": {"GpuModel": "NVIDIA H100 NVL GPU", "DriverPackage": "nvidia-open", "RhelDriverModuleStream": "615-open", "RhelCudaPackage": "nvidia-open"},
+                "NCC_H100_v5 series": {"GpuModel": "NVIDIA H100 Tensor Core GPU", "DriverPackage": "nvidia-open", "RhelDriverModuleStream": "615-open", "RhelCudaPackage": "nvidia-open"},
+                "NDv2 series": {"GpuModel": "NVIDIA Tesla V100"},
+                "ND family": {"VMSeries": "ND*-A100-v4, ND-H100-V5, ND-H200-v5, ND-GB200-v6, ND-GB300-v6", "DriverPackage": "nvidia-open", "RhelDriverModuleStream": "615-open", "RhelCudaPackage": "nvidia-open"}
+              },
+              "Drivers": [
+                {
+                  "SupportedOSVersions": ["Ubuntu 26.04 LTS"],
+                  "RepoUrl": "https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2604/x86_64/",
+                  "RepositorySetup": {
+                    "PackageManager": "apt",
+                    "Trust": {
+                      "Method": "keyring",
+                      "PackageUrl": "https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2604/x86_64/cuda-keyring_1.1-1_all.deb",
+                      "PackageFile": "cuda-keyring_1.1-1_all.deb"
+                    }
+                  },
+                  "InstallMethod": 1
+                },
+                {
+                  "SupportedOSVersions": ["Ubuntu 24.04 LTS"],
+                  "RepoUrl": "https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2404/x86_64/",
+                  "RepositorySetup": {
+                    "PackageManager": "apt",
+                    "Trust": {
+                      "Method": "keyring",
+                      "PackageUrl": "https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2404/x86_64/cuda-keyring_1.1-1_all.deb",
+                      "PackageFile": "cuda-keyring_1.1-1_all.deb"
+                    }
+                  },
+                  "InstallMethod": 1
+                },
+                {
+                  "SupportedOSVersions": ["Ubuntu 22.04 LTS"],
+                  "RepoUrl": "https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2204/x86_64/",
+                  "RepositorySetup": {
+                    "PackageManager": "apt",
+                    "Trust": {
+                      "Method": "keyring",
+                      "PackageUrl": "https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2204/x86_64/cuda-keyring_1.1-1_all.deb",
+                      "PackageFile": "cuda-keyring_1.1-1_all.deb"
+                    }
+                  },
+                  "InstallMethod": 1
+                },
+                {
+                  "SupportedOSVersions": ["RHEL/CentOS 10.x"],
+                  "RepoUrl": "https://developer.download.nvidia.com/compute/cuda/repos/rhel10/x86_64/cuda-rhel10.repo",
+                  "DKMSUrl": "https://dl.fedoraproject.org/pub/epel/epel-release-latest-10.noarch.rpm",
+                  "InstallMethod": 2
+                },
+                {
+                  "SupportedOSVersions": ["RHEL/CentOS 9.x"],
+                  "RepoUrl": "https://developer.download.nvidia.com/compute/cuda/repos/rhel9/x86_64/cuda-rhel9.repo",
+                  "DKMSUrl": "https://dl.fedoraproject.org/pub/epel/epel-release-latest-9.noarch.rpm",
+                  "DriverModuleStream": "615",
+                  "InstallMethod": 2
+                },
+                {
+                  "SupportedOSVersions": ["RHEL/CentOS 8.x"],
+                  "RepoUrl": "https://developer.download.nvidia.com/compute/cuda/repos/rhel8/x86_64/cuda-rhel8.repo",
+                  "DKMSUrl": "https://dl.fedoraproject.org/pub/epel/epel-release-latest-8.noarch.rpm",
+                  "DriverModuleStream": "615",
+                  "InstallMethod": 2
+                }
+              ]
+            },
             {
               "DriverVersion": "610",
               "DriverBranch": "610",
