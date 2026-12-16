@@ -98,7 +98,7 @@
             ]
           },
           {
-            "DriverVersion": "26.10.19.06",
+            "DriverVersion": "26.10.19.17",
             "SupportedVmFamilyAndGPUModel": {
               "NVads_V710_v5 Series": "AMD Radeon PRO V710 GPU"
             },
@@ -111,10 +111,10 @@
                   "Windows 11 22H2",
                   "Windows 11 21H2"
                 ],
-                "DirLink": "https://download.microsoft.com/download/2a7004e8-7ea7-45df-a1c8-0bafc7e9ea18/73482_WHQL-AMD-Software-Cloud-Edition-26.10.19.06-Win11-Azure-NV32.exe",
-                "FwLink": "https://download.microsoft.com/download/2a7004e8-7ea7-45df-a1c8-0bafc7e9ea18/73482_WHQL-AMD-Software-Cloud-Edition-26.10.19.06-Win11-Azure-NV32.exe",
+                "DirLink": "https://download.microsoft.com/download/9d77e30b-11ae-4a44-8c66-21cba4a08770/WHQL-AMD-Software-Cloud-Edition-26.10.19.17-Win11-V710-Azure.exe",
+                "FwLink": "https://download.microsoft.com/download/9d77e30b-11ae-4a44-8c66-21cba4a08770/WHQL-AMD-Software-Cloud-Edition-26.10.19.17-Win11-V710-Azure.exe",
                 "DriverPath": "AMD\\AMD-Software-Installer\\Packages\\Drivers\\Display\\WT6A_INF\\*.inf",
-                "DriverFileSize": 717119520
+                "DriverFileSize": 717014792
               },
               {
                 "SupportedOSVersions": [
@@ -125,10 +125,10 @@
                   "Windows 11 Enterprise multi-session 22H2",
                   "Windows 11 Enterprise multi-session 21H2"
                 ],
-                "DirLink": "https://download.microsoft.com/download/7b2702fd-0263-4af9-9eac-bea3ecd53366/73484_WHQL-AMD-Software-Cloud-Edition-26.10.19.06-WinSvr2022-Azure-NV32.exe",
-                "FwLink": "https://download.microsoft.com/download/7b2702fd-0263-4af9-9eac-bea3ecd53366/73484_WHQL-AMD-Software-Cloud-Edition-26.10.19.06-WinSvr2022-Azure-NV32.exe",
+                "DirLink": "https://download.microsoft.com/download/370a1199-0073-4ffe-a68c-209c3f235e76/73484_WHQL-AMD-Software-Cloud-Edition-26.10.19.17-WinSvr2022-V710-Azure.exe",
+                "FwLink": "https://download.microsoft.com/download/370a1199-0073-4ffe-a68c-209c3f235e76/73484_WHQL-AMD-Software-Cloud-Edition-26.10.19.17-WinSvr2022-V710-Azure.exe",
                 "DriverPath": "AMD\\AMD-Software-Installer\\Packages\\Drivers\\Display\\WT6A_INF\\*.inf",
-                "DriverFileSize": 639166976
+                "DriverFileSize": 639138768
               },
               {
                 "SupportedOSVersions": [
@@ -147,10 +147,10 @@
                   "Windows Server 2025",
                   "Windows 11 Enterprise multi-session 25H2"
                 ],
-                "DirLink": "https://download.microsoft.com/download/f9fef6a3-0b7c-4dce-a61b-dca0faf920ff/73483_WHQL-AMD-Software-Cloud-Edition-26.10.19.06-WinSvr2025-Azure-NV32.exe",
-                "FwLink": "https://download.microsoft.com/download/f9fef6a3-0b7c-4dce-a61b-dca0faf920ff/73483_WHQL-AMD-Software-Cloud-Edition-26.10.19.06-WinSvr2025-Azure-NV32.exe",
+                "DirLink": "https://download.microsoft.com/download/ed3e161d-714a-4db8-ad42-3be33b7bcff1/73483_WHQL-AMD-Software-Cloud-Edition-26.10.19.17-WinSvr2025-V710-Azure.exe",
+                "FwLink": "https://download.microsoft.com/download/ed3e161d-714a-4db8-ad42-3be33b7bcff1/73483_WHQL-AMD-Software-Cloud-Edition-26.10.19.17-WinSvr2025-V710-Azure.exe",
                 "DriverPath": "AMD\\AMD-Software-Installer\\Packages\\Drivers\\Display\\WT6A_INF\\*.inf",
-                "DriverFileSize": 639165760
+                "DriverFileSize": 639141472
               }
             ]
           }
@@ -160,7 +160,7 @@
         "Name": "Cloud Edition - Gaming Update",
         "Versions": [
           {
-            "DriverVersion": "25.10.43.16",
+            "DriverVersion": "25.10.43.28",
             "SupportedVmFamilyAndGPUModel": {
               "NGads_V620 Series": "AMD Radeon PRO V620 GPU"
             },
@@ -173,29 +173,29 @@
                   "Windows 11 22H2",
                   "Windows 11 21H2"
                 ],
-                "DirLink": "https://download.microsoft.com/download/52433ff3-394f-41be-b235-4a0a3eb005a2/73543_WHQL-AMD-Software-Cloud-Edition-25.10.43.16-Win11-azure.exe",
-                "FwLink": "https://download.microsoft.com/download/52433ff3-394f-41be-b235-4a0a3eb005a2/73543_WHQL-AMD-Software-Cloud-Edition-25.10.43.16-Win11-azure.exe",
+                "DirLink": "https://download.microsoft.com/download/f7a7fdd3-213d-4c93-a8e6-34f0b8db068b/73543_WHQL-AMD-Software-Cloud-Edition-25.10.43.28-Win11-v620-Azure.exe",
+                "FwLink": "https://download.microsoft.com/download/f7a7fdd3-213d-4c93-a8e6-34f0b8db068b/73543_WHQL-AMD-Software-Cloud-Edition-25.10.43.28-Win11-v620-Azure.exe",
                 "DriverPath": "AMD\\AMD-Software-Installer\\Packages\\Drivers\\Display\\WT6A_INF\\*.inf",
-                "DriverFileSize": 758354992
+                "DriverFileSize": 758617696
               },
               {
                 "SupportedOSVersions": [
                   "Windows Server 2022",
                   "Windows 11 Enterprise multi-session"
                 ],
-                "DirLink": "https://download.microsoft.com/download/10cd24f1-8368-4af2-9378-6befad4b634d/73546_WHQL-AMD-Software-Cloud-Edition-25.10.43.16-WinSvr2022-azure-v620.exe",
-                "FwLink": "https://download.microsoft.com/download/10cd24f1-8368-4af2-9378-6befad4b634d/73546_WHQL-AMD-Software-Cloud-Edition-25.10.43.16-WinSvr2022-azure-v620.exe",
+                "DirLink": "https://download.microsoft.com/download/eb3cad72-8fb3-4582-a411-2c735e177d5e/73546_WHQL-AMD-Software-Cloud-Edition-25.10.43.28-WinSvr2022-v620-Azure.exe",
+                "FwLink": "https://download.microsoft.com/download/eb3cad72-8fb3-4582-a411-2c735e177d5e/73546_WHQL-AMD-Software-Cloud-Edition-25.10.43.28-WinSvr2022-v620-Azure.exe",
                 "DriverPath": "AMD\\AMD-Software-Installer\\Packages\\Drivers\\Display\\WT6A_INF\\*.inf",
-                "DriverFileSize": 681634240
+                "DriverFileSize": 681920272
               },
               {
                 "SupportedOSVersions": [
                   "Windows Server 2025"
                 ],
-                "DirLink": "https://download.microsoft.com/download/cd27b242-a143-4c91-8ebb-42c283f4af84/73544_WHQL-AMD-Software-Cloud-Edition-25.10.43.16-WinSvr2025-azure-v620.exe",
-                "FwLink": "https://download.microsoft.com/download/cd27b242-a143-4c91-8ebb-42c283f4af84/73544_WHQL-AMD-Software-Cloud-Edition-25.10.43.16-WinSvr2025-azure-v620.exe",
+                "DirLink": "https://download.microsoft.com/download/7f653bda-13d5-45ec-93d5-3fc588461486/73544_WHQL-AMD-Software-Cloud-Edition-25.10.43.28-WinSvr2025-v620-Azure.exe",
+                "FwLink": "https://download.microsoft.com/download/7f653bda-13d5-45ec-93d5-3fc588461486/73544_WHQL-AMD-Software-Cloud-Edition-25.10.43.28-WinSvr2025-v620-Azure.exe",
                 "DriverPath": "AMD\\AMD-Software-Installer\\Packages\\Drivers\\Display\\WT6A_INF\\*.inf",
-                "DriverFileSize": 681613040
+                "DriverFileSize": 681900776
               }
             ]
           }
